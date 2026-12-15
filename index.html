@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus Pharmacy | Your Health, Our Priority</title>
+    <meta name="description" content="CarePlus Pharmacy - Your neighbourhood destination for healthcare, wellness and personal care essentials.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">✚</span>
+                <span>CarePlus<span class="logo-light"> Pharmacy</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Contact Us ↗</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEIGHBOURHOOD PHARMACY</span>
+                    <h1>Your Health.<br><span>Our Priority.</span></h1>
+                    <p class="hero-description">
+                        Your trusted destination for everyday healthcare,
+                        wellness and personal care essentials.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#categories" class="primary-button">Explore Categories ↗</a>
+                        <a href="#about" class="secondary-button">Learn More</a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="note-icon">✓</span>
+                        Friendly service. Healthcare essentials. Everyday care.
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1000&q=85"
+                         alt="Healthcare products and pharmacy supplies">
+                    <div class="floating-card">
+                        <span class="floating-icon">✚</span>
+                        <div>
+                            <strong>Care that matters</strong>
+                            <small>Here for your wellbeing</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-strip">
+            <div class="container trust-grid">
+                <div><span>✚</span> Healthcare Essentials</div>
+                <div><span>♡</span> Personal Care</div>
+                <div><span>✓</span> Helpful Service</div>
+            </div>
+        </section>
+
+        <section class="categories section" id="categories">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">WHAT WE OFFER</span>
+                    <h2>Explore Our <span>Categories</span></h2>
+                    <p>Discover everyday healthcare and wellness essentials.</p>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" id="searchInput" placeholder="Search categories...">
+                </div>
+
+                <div class="category-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="wellness">Wellness</button>
+                    <button class="filter-btn" data-filter="personal">Personal Care</button>
+                    <button class="filter-btn" data-filter="firstaid">First Aid</button>
+                    <button class="filter-btn" data-filter="devices">Health Devices</button>
+                </div>
+
+                <div class="category-grid" id="categoryGrid">
+                    <article class="category-card" data-category="wellness">
+                        <div class="category-icon mint">♡</div>
+                        <h3>Health & Wellness</h3>
+                        <p>Everyday wellness and healthcare essentials.</p>
+                        <a href="#contact">Enquire now ↗</a>
+                    </article>
+
+                    <article class="category-card" data-category="personal">
+                        <div class="category-icon peach">✿</div>
+                        <h3>Personal Care</h3>
+                        <p>Daily hygiene, skin and personal care products.</p>
+                        <a href="#contact">Enquire now ↗</a>
+                    </article>
+
+                    <article class="category-card" data-category="firstaid">
+                        <div class="category-icon lavender">✚</div>
+                        <h3>First Aid</h3>
+                        <p>Bandages, dressings and basic first aid supplies.</p>
+                        <a href="#contact">Enquire now ↗</a>
+                    </article>
+
+                    <article class="category-card" data-category="devices">
+                        <div class="category-icon blue">⌁</div>
+                        <h3>Health Devices</h3>
+                        <p>Explore selected health monitoring devices.</p>
+                        <a href="#contact">Enquire now ↗</a>
+                    </article>
+                </div>
+
+                <p class="no-results" id="noResults">No matching categories found.</p>
+                <p class="prescription-note">
+                    Prescription medicines are dispensed only against a valid prescription
+                    and subject to applicable legal requirements. Product availability may vary.
+                </p>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1000&q=85"
+                         alt="Organised pharmacy shelves">
+                </div>
+                <div class="about-content">
+                    <span class="eyebrow">ABOUT CAREPLUS</span>
+                    <h2>Care You Can <span>Count On.</span></h2>
+                    <p>
+                        At CarePlus Pharmacy, we believe that healthcare should
+                        feel simple, approachable and accessible.
+                    </p>
+                    <p>
+                        We aim to help customers find everyday healthcare,
+                        wellness and personal care essentials with friendly service.
+                    </p>
+                    <div class="about-points">
+                        <div><span>✓</span> Customer-focused service</div>
+                        <div><span>✓</span> Healthcare essentials</div>
+                        <div><span>✓</span> Helpful product enquiries</div>
+                    </div>
+                    <a href="#contact" class="primary-button">Get In Touch ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-content">
+                    <span class="eyebrow">GET IN TOUCH</span>
+                    <h2>We're Here to <span>Help You.</span></h2>
+                    <p>Have a question about product availability? Contact our store.</p>
+
+                    <div class="contact-detail">
+                        <span class="detail-icon">⌖</span>
+                        <div>
+                            <strong>Our Location</strong>
+                            <p>[Add your pharmacy address]</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="detail-icon">☎</span>
+                        <div>
+                            <strong>Call Us</strong>
+                            <p>[Add your phone number]</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="detail-icon">◷</span>
+                        <div>
+                            <strong>Store Hours</strong>
+                            <p>[Add your opening hours]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Send an Enquiry</h3>
+                    <p>Fill in your details and we'll help you get in touch.</p>
+
+                    <form id="contactForm">
+                        <label for="customerName">Your Name</label>
+                        <input type="text" id="customerName" placeholder="Enter your name" required>
+
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" placeholder="Enter your phone number"
+                               pattern="[0-9+\-\s]{8,15}" required>
+
+                        <label for="customerMessage">Your Message</label>
+                        <textarea id="customerMessage" rows="4"
+                                  placeholder="Write your enquiry..." required></textarea>
+
+                        <button type="submit" class="primary-button form-button">Send via WhatsApp ↗</button>
+                    </form>
+                    <small class="form-note">Please do not share prescriptions or sensitive medical information through this form.</small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon">✚</span>
+                <span>CarePlus<span class="logo-light"> Pharmacy</span></span>
+            </a>
+            <p>Everyday care. A healthier tomorrow.</p>
+            <p class="copyright">© <span id="year"></span> CarePlus Pharmacy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" id="whatsappButton" href="#" target="_blank"
+       rel="noopener noreferrer" aria-label="Contact us on WhatsApp">☏</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
